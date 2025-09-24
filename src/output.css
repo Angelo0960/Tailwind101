@@ -21,8 +21,14 @@
     --spacing: 0.25rem;
     --text-lg: 1.125rem;
     --text-lg--line-height: calc(1.75 / 1.125);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
     --font-weight-thin: 100;
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
@@ -399,6 +405,71 @@
       list-style-image: url(./);
     }
   }
+  .md\:list-image-\[url\(\.\/s\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./s);
+    }
+  }
+  .md\:list-image-\[url\(\.\/sr\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./sr);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/e\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/e);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/em\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/em);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/ema\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/ema);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/emai\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/emai);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/email\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/email);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/email1\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/email1);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/email1\.\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/email1.);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/email1\.p\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/email1.p);
+    }
+  }
+  .md\:list-image-\[url\(\.\/src\/email1\.pn\)\] {
+    @media (width >= 48rem) {
+      list-style-image: url(./src/email1.pn);
+    }
+  }
   .md\:list-image-\[url\(\.\/src\/email1\.png\)\] {
     @media (width >= 48rem) {
       list-style-image: url(./src/email1.png);
@@ -642,6 +713,24 @@
   .md\:list-image-\[url\] {
     @media (width >= 48rem) {
       list-style-image: url;
+    }
+  }
+  .md\:text-5xl {
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+  }
+  .lg\:text-2xl {
+    @media (width >= 64rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .lg\:text-6xl {
+    @media (width >= 64rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
     }
   }
 }
